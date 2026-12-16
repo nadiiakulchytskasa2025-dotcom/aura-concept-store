@@ -1,0 +1,425 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA CONCEPT STORE</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. ШАПКА САЙТУ ТА БУРГЕР-МЕНЮ (CSS-ONLY) -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">
+        <span class="logo__title">AURA</span>
+        <span class="logo__subtitle">CONCEPT STORE</span>
+      </a>
+
+      <input type="checkbox" id="burger-toggle" class="burger-toggle">
+      <label for="burger-toggle" class="burger-btn" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#collection" class="nav__link">Collection</a></li>
+          <li><a href="#packages" class="nav__link">Styling Packages</a></li>
+          <li><a href="#lookbook" class="nav__link">Lookbook</a></li>
+          <li><a href="#location" class="nav__link">Location</a></li>
+          <li><a href="#fitting" class="nav__link">Fitting</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a href="#fitting" class="btn btn--outline header__btn">Book Fitting</a>
+    </div>
+  </header>
+
+  <!-- 2. HERO СЕКЦІЯ (МОДУЛЬ 07: ВЛАСНА АНІМАЦІЯ ПОЯВИ НА @KEYFRAMES З ЗАТРИМКАМИ) -->
+  <section class="hero">
+    <video class="hero__video" autoplay loop muted playsinline poster="img/hero.jpg">
+      <source src="video/video.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title hero-animate hero-animate--1">
+          AURA. Clothing for those who value details.
+        </h1>
+
+        <div class="status-badge hero-animate hero-animate--2">
+          <span class="status-badge__dot"></span>
+          <span>Open now (09:00 – 21:00)</span>
+        </div>
+
+        <div class="hero__actions hero-animate hero-animate--3">
+          <a href="#collection" class="btn btn--primary">
+            <span>Explore New Drop</span>
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#packages" class="btn btn--ghost">Styling Packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. КАТАЛОГ (TRANSITION + TRANSFORM: SCALE/TRANSLATEY) -->
+  <section class="section" id="collection">
+    <div class="container">
+      <p class="section__subtitle">Drop / New collection</p>
+      <h2 class="section__title">AUTUMN/WINTER '26 DROP</h2>
+      <p class="section__desc">
+        A modern and minimalist collection inspired by urban architecture and the coziness of autumn evenings.
+      </p>
+
+      <div class="cards-grid">
+        <article class="card product-card">
+          <div class="card__image-holder">
+            <img src="img/look1.jpg" alt="Beige autumn suit" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Beige autumn suit</h3>
+            <p class="card__meta">100% Virgin Italian Wool</p>
+            <div class="card__footer">
+              <span class="card__price">€320</span>
+              <a href="#fitting" class="btn btn--outline btn--sm">Reserve</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="card__image-holder">
+            <img src="img/look2.jpg" alt="Beige wool vest" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Beige wool vest</h3>
+            <p class="card__meta">Structured Merino Wool</p>
+            <div class="card__footer">
+              <span class="card__price">€180</span>
+              <a href="#fitting" class="btn btn--outline btn--sm">Reserve</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="card__image-holder">
+            <img src="img/look3.jpg" alt="Formal grey suit" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Formal grey suit</h3>
+            <p class="card__meta">Architectural Charcoal Tailoring</p>
+            <div class="card__footer">
+              <span class="card__price">€340</span>
+              <a href="#fitting" class="btn btn--outline btn--sm">Reserve</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="card__image-holder">
+            <img src="img/look4.jpg" alt="Grey cashmere sweater" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Grey cashmere sweater</h3>
+            <p class="card__meta">100% Mongolian Cashmere</p>
+            <div class="card__footer">
+              <span class="card__price">€210</span>
+              <a href="#fitting" class="btn btn--outline btn--sm">Reserve</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. БЛОК З ЦІНАМИ (3 ТАРИФНІ ПАКЕТИ) -->
+  <section class="section section--tinted" id="packages">
+    <div class="container">
+      <p class="section__subtitle">Personal Styling &amp; Service</p>
+      <h2 class="section__title">STYLING PACKAGES</h2>
+      <p class="section__desc">
+        Choose the format of your visit to AURA Concept Store. From a quick showroom fitting to full seasonal capsule curation with a personal stylist.
+      </p>
+
+      <div class="pricing-grid">
+        <article class="card pricing-card">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Showroom Fitting</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">0</span>
+              <span class="pricing-card__currency">€</span>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Private fitting room for 45 min</li>
+            <li>Selection of up to 6 pieces</li>
+            <li>Complimentary espresso or matcha</li>
+          </ul>
+          <a href="#fitting" class="btn btn--outline pricing-card__btn">Book Free Visit</a>
+        </article>
+
+        <article class="card pricing-card pricing-card--featured">
+          <span class="pricing-card__badge">Most Popular</span>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Capsule Curation</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">65</span>
+              <span class="pricing-card__currency">€</span>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>90 min with a senior stylist</li>
+            <li>Building 3–4 complete outfits</li>
+            <li>Individual tailoring adjustments</li>
+            <li>Deducted from purchase over €300</li>
+          </ul>
+          <a href="#fitting" class="btn btn--primary pricing-card__btn">Select Capsule</a>
+        </article>
+
+        <article class="card pricing-card">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Private Evening</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">140</span>
+              <span class="pricing-card__currency">€</span>
+            </div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Closed-door showroom after 20:00</li>
+            <li>Lead creative director consultation</li>
+            <li>Prosecco &amp; curated lookbook PDF</li>
+          </ul>
+          <a href="#fitting" class="btn btn--outline pricing-card__btn">Request Private</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. СЕКЦІЯ ЛОКАЦІЇ ТА ГОДИН РОБОТИ -->
+  <section class="section" id="location">
+    <div class="container">
+      <div class="location__container">
+        <div class="location__info">
+          <div>
+            <p class="section__subtitle">Visit Us</p>
+            <h2 class="location__address">15 Rurur St., Lviv</h2>
+            <p class="location__sub">2nd floor, entrance from the building near the coffee shop.</p>
+          </div>
+
+          <div>
+            <h3 class="location__table-title">WORKING HOURS &amp; SERVICES:</h3>
+            <table class="hours-table">
+              <caption>Store schedule and personal stylist availability</caption>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Hours</th>
+                  <th>Personal Stylist</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mon–Fri</td>
+                  <td>09:00–21:00</td>
+                  <td>By appointment</td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td>10:00–20:00</td>
+                  <td>Available all day</td>
+                </tr>
+                <tr>
+                  <td>Sunday</td>
+                  <td>10:00–18:00</td>
+                  <td>12:00–17:00</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3">* Private closed-door fittings available after 20:00 upon request</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2573.084123456789!2d24.031111!3d49.8425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473add7c31d044ad%3A0x2633065eb0d8b2d!2sLviv!5e0!3m2!1sen!2sua!4v1600000000000!5m2!1sen!2sua"
+            loading="lazy"
+            title="Store Location Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. СЕКЦІЯ LOOKBOOK -->
+  <section class="section" id="lookbook">
+    <div class="container">
+      <p class="section__subtitle">Editorial</p>
+      <h2 class="section__title">LOOKBOOK FW '26</h2>
+
+      <div class="lookbook-grid">
+        <div class="lookbook-item item-1">
+          <img src="img/look1.jpg" alt="Lookbook 1" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look2.jpg" alt="Lookbook 2" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look3.jpg" alt="Lookbook 3" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look4.jpg" alt="Lookbook 4" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look5.jpg" alt="Lookbook 5" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look6.jpg" alt="Lookbook 6" loading="lazy">
+        </div>
+        <div class="lookbook-item">
+          <img src="img/look7.jpg" alt="Lookbook 7" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BOOKING & FAQ -->
+  <section class="section" id="fitting">
+    <div class="container">
+      <div class="double-block">
+        <div class="card booking-form">
+          <h2 class="booking-form__title">BOOK A FITTING APPOINTMENT</h2>
+          <p class="booking-form__subtitle">with a personal stylist</p>
+
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="client-name" class="form-label">Full Name *</label>
+              <input type="text" id="client-name" name="client_name" class="form-input" placeholder="Olena Kovalenko" minlength="2" required>
+            </div>
+
+            <div class="form-group form-row">
+              <div class="form-col">
+                <label for="client-phone" class="form-label">Phone Number *</label>
+                <input type="tel" id="client-phone" name="client_phone" class="form-input" placeholder="+380 (XX) XXX XX XX" required>
+              </div>
+              <div class="form-col">
+                <label for="client-email" class="form-label">Email</label>
+                <input type="email" id="client-email" name="client_email" class="form-input" placeholder="olena@example.com">
+              </div>
+            </div>
+
+            <div class="form-group form-row">
+              <div class="form-col">
+                <label for="fitting-date" class="form-label">Preferred Date *</label>
+                <input type="date" id="fitting-date" name="fitting_date" class="form-input" required>
+              </div>
+              <div class="form-col">
+                <label for="fitting-time" class="form-label">Preferred Time *</label>
+                <input type="time" id="fitting-time" name="fitting_time" class="form-input" min="09:00" max="21:00" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="package-select" class="form-label">Selected Package</label>
+              <select id="package-select" name="package" class="form-input form-select">
+                <option value="showroom">Showroom Fitting (Free)</option>
+                <option value="capsule" selected>Capsule Curation (€65 — Most Popular)</option>
+                <option value="private">Private Evening (€140)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="client-notes" class="form-label">Size &amp; Preferences (Optional)</label>
+              <textarea id="client-notes" name="notes" rows="3" class="form-input form-textarea" placeholder="Your clothing size, preferred pieces, or special requests..."></textarea>
+            </div>
+
+            <div class="form-group checkbox-list">
+              <label class="custom-control">
+                <input type="checkbox" name="drinks" value="espresso" checked>
+                <span>Complimentary specialty coffee / matcha upon arrival</span>
+              </label>
+              <label class="custom-control">
+                <input type="checkbox" name="privacy" required>
+                <span>I agree to the processing of personal data *</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Submit an application</button>
+          </form>
+        </div>
+
+        <div class="faq-list" id="faq">
+          <p class="section__subtitle">Questions</p>
+          <h2 class="section__title">FAQ</h2>
+
+          <details class="faq-item" open>
+            <summary class="faq-title">How do you care for cashmere and wool garments?</summary>
+            <p class="faq-desc">
+              We recommend dry cleaning or gentle hand washing at temperatures up to 30°C using specialized products.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-title">How do I book a personal fitting?</summary>
+            <p class="faq-desc">
+              You can book an appointment by filling out the form on the left or contacting us via phone or Instagram.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-title">What are the delivery and return terms?</summary>
+            <p class="faq-desc">
+              We offer worldwide shipping. Returns and exchanges are accepted within 14 days of purchase.
+            </p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ФУТЕР -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__container">
+        <div class="footer__col">
+          <p class="footer__about">
+            AURA is a conceptual space dedicated to a foundational wardrobe and quiet luxury. Understated design, premium fabrics, and attention to detail.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>NAVIGATION</h4>
+          <a href="#fitting">Personal Fitting</a>
+          <a href="#packages">Styling Packages</a>
+          <a href="#collection">'26 Collection</a>
+          <a href="#location">Location</a>
+        </div>
+
+        <div class="footer__col">
+          <h4>AURA CONTACTS</h4>
+          <p>15 Rurur St., Lviv</p>
+          <p>+380 (00) 000 00 00</p>
+          <p>info@gmail.com</p>
+          <p>FB | IG</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>SERVICE AND SERVICES</h4>
+          <a href="#fitting">Book a fitting</a>
+          <a href="#">Delivery and payment</a>
+          <a href="#">Exchanges and returns</a>
+          <a href="#">Product care</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
